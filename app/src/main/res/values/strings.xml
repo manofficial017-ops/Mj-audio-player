@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Moonwalk Player</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_playlists">القوائم</string>
+    <string name="nav_ai_chat">خبير الأغاني</string>
+    <string name="cd_hero_stage">خلفية مسرح مايكل جاكسون</string>
+    <string name="cd_album_art">غلاف الألبوم</string>
+    <string name="cd_studio_header">استوديو التسجيل</string>
+    <string name="cd_play">تشغيل</string>
+    <string name="cd_pause">إيقاف مؤقت</string>
+    <string name="cd_next">الأغنية التالية</string>
+    <string name="cd_previous">الأغنية السابقة</string>
+    <string name="cd_shuffle">تشغيل عشوائي</string>
+    <string name="cd_repeat">تكرار</string>
+    <string name="cd_favorite">إضافة للمفضلة</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_close">إغلاق</string>
+    <string name="cd_import_files">استيراد ملفات صوتية</string>
+    <string name="cd_import_folder">استيراد مجلد أغاني</string>
+    <string name="cd_send_message">إرسال الرسالة</string>
+    <string name="cd_clear_chat">مسح المحادثة</string>
+    <string name="cd_add_to_playlist">إضافة لقائمة تشغيل</string>
+    <string name="cd_link_audio">ربط ملف صوتي</string>
+    <string name="cd_sound_check">اختبار الصوت أوفلاين</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Moonwalk Player",
+  "description": "Offline Michael Jackson discography & local audio player with Gemini music historian",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
